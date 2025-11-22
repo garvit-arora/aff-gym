@@ -120,3 +120,4 @@ aff/
 
 This project is created for AFF Gym.
 
+# aff-gym
